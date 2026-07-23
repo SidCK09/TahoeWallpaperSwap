@@ -1,0 +1,7 @@
+*.mov
+*.mp4
+*.webm
+*.mkv
+backups/
+tools/applemux
+.DS_Store
